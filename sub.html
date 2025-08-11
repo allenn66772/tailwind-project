@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+ <!-- navbar -->
+  <header class="flex justify-between items-center p-4 border-b">
+    <!-- logo -->
+    <div class="text-2xl font-bold">
+      <span class="font-black">EVM</span><span class="text-yellow-500">wheels</span>
+    </div>
+
+    <!-- llinks -->
+    <div class="flex">
+      <nav class=" hidden md:flex space-x-6">
+        <a href="./index.html" class="hover:text-yellow-500 pt-2">Home</a>
+        <a href="./about.html" class="hover:text-yellow-500 pt-2">About</a>
+        <a href="Rentalbookings.html" class="hover:text-yellow-500 pt-2">Rental Bookings</a>
+        
+        <a href="tours.html" class="hover:text-yellow-500 pt-2">Tours</a>
+        <a href="./contact.html" class="hover:text-yellow-500 pt-2">Contact</a>
+        <a href="#testimonials" class="hover:text-yellow-500 pt-2">Testimonials</a>
+        <a href="./sub.html" class="hover:text-yellow-500 pt-2">Subscription</a>
+                <a href="login.html" class="bg-black text-white px-8 py-2 rounded hover:bg-yellow-500 hover:text-black">Login</a>
+      </nav>
+  
+      <!-- dropdown menu -->
+      <div class="md: bg-yellow-500 p-2 rounded mx-3">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+
+
+    <section class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+  <!-- Left Section -->
+  <div>
+    <h1 class="font-bold text-6xl">Need a Convenient Car Subscription?</h1>
+    <p class="text-lg text-gray-700 pt-5">
+      EVM Wheels offers reliable and flexible car rental subscriptions. <br>
+      Choose from a variety of vehicles and enjoy competitive rates <br>
+      for your preferred duration.
+    </p>
+
+    <!-- Booking Card -->
+    <div class="bg-white shadow-lg rounded-2xl p-6 mt-6 w-full max-w-md">
+      <!-- Tabs -->
+      <div class="flex space-x-2 mb-6">
+        <button class="flex items-center space-x-2 bg-yellow-500 text-black px-4 py-2 rounded-md font-semibold">
+          <img src="./media/37923980-mercedes_benz_s_class-removebg-preview.png" alt="Car" class="w-8 h-6">
+          <span>Cars</span>
+        </button>
+        <button class="flex items-center space-x-2 border border-gray-300 px-4 py-2 rounded-md text-gray-600">
+          <img src="./media/ultraviolettef77mach2_1728657011-removebg-preview.png" alt="Bike" class="w-8 h-6">
+          <span>Bikes</span>
+        </button>
+      </div>
+
+      <!-- Location -->
+      <div class="mb-4">
+        <label class="block font-semibold mb-1">Locations</label>
+        <input type="text" placeholder="Choose a location" class="w-full border rounded-md px-3 py-2 text-gray-500 focus:outline-none focus:ring-2 focus:ring-yellow-500" />
+      </div>
+
+      <!-- Date & Time -->
+      <div class="grid grid-cols-2 gap-4 mb-4">
+        <div>
+          <label class="block font-semibold mb-1">Date</label>
+          <input type="date" class="w-full border rounded-md px-3 py-2 text-gray-500 focus:outline-none focus:ring-2 focus:ring-yellow-500" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Time</label>
+          <input type="time" class="w-full border rounded-md px-3 py-2 text-gray-500 focus:outline-none focus:ring-2 focus:ring-yellow-500" />
+        </div>
+      </div>
+
+      <!-- Duration -->
+      <div class="mb-6">
+        <label class="block font-semibold mb-1">Duration</label>
+        <input type="text" placeholder="Choose duration" class="w-full border rounded-md px-3 py-2 text-gray-500 focus:outline-none focus:ring-2 focus:ring-yellow-500" />
+      </div>
+
+      <!-- Search Button -->
+      <button class="bg-yellow-500 text-black font-bold w-full py-3 rounded-md hover:bg-yellow-600 transition">
+        Search
+      </button>
+    </div>
+  </div>
+
+  <!-- Right Section - Vehicle Image -->
+  <div class="flex justify-center">
+    <img src="./media/xf-exterior-right-front-three-quarter-2.avif" alt="Car and Bike" class="max-h-96 object-contain">
+  </div>
+
+  <!--  -->
+<div class=" bg-gray-100 md:w-7xl mt-6">
+
+  <!-- HOW IT WORKS Section -->
+  <section class="bg-gray-50 w-full py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <!-- Subtitle -->
+      <p class="text-gray-700 uppercase tracking-wide font-semibold mb-2">
+        HOW IT WORKS
+      </p>
+      <!-- Title -->
+      <h2 class="text-3xl md:text-4xl font-bold text-yellow-500 mb-12">
+        Three Quick Steps to Begin Your Journey
+      </h2>
+
+      <!-- Steps Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        
+        <!-- Step 1 -->
+        <div class="flex flex-col items-center">
+          <div class="bg-yellow-400 p-4 rounded-xl shadow-md mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M4 16v1a1 1 0 001 1h1m14-2v1a1 1 0 01-1 1h-1m-2-7V7a4 4 0 00-8 0v3M5 12h14M7 12v6m10-6v6" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-gray-800">Choose Your Location</h3>
+          <p class="text-gray-500 text-sm mt-1">Select the location that works best for you.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex flex-col items-center">
+          <div class="bg-yellow-400 p-4 rounded-xl shadow-md mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-gray-800">Pick-Up Date and Duration</h3>
+          <p class="text-gray-500 text-sm mt-1">Choose when and for how long.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex flex-col items-center">
+          <div class="bg-yellow-400 p-4 rounded-xl shadow-md mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path d="M12 11c0-1.657-1.343-3-3-3S6 9.343 6 11s1.343 3 3 3 3-1.343 3-3zm7-1a9 9 0 11-6-8.485V5h2V1.515A9 9 0 0119 10z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-gray-800">Book Your Ride</h3>
+          <p class="text-gray-500 text-sm mt-1">Confirm and reserve your vehicle.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</div>
+</section>
+
+<!--  -->
+ <section class="w-full bg-white py-16">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+        <!-- Text Content -->
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+            Flexible Car Rental<br>
+            Subscriptions to Fit Your Needs
+          </h2>
+          <p class="mt-4 text-gray-600 leading-relaxed">
+            EVM Wheels offers flexible Car rental subscriptions, allowing you to choose the
+            duration that fits your schedule. Rent a Car for any period you need, with complete
+            control over the length of your subscription. Our simple process gives you access
+            to a diverse fleet, making it easy to get the vehicle you want for the time you need.
+          </p>
+        </div>
+
+        <!-- Image Content -->
+        <div class="relative flex justify-center md:justify-end">
+          <!-- Yellow Ellipse Background -->
+          <div class="absolute bottom-0 w-72 h-28 bg-yellow-400 rounded-full -z-10"></div>
+          <!-- Car Image -->
+          <img src="https://i.ibb.co/Jt7FrL0/red-car.png" alt="Car" class="relative max-w-sm md:max-w-md lg:max-w-lg">
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!--  -->
+    <section class="w-full flex justify-center py-12">
+    <div class="bg-black text-white rounded-3xl p-10 w-full max-w-7xl">
+      <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-gray-600">
+
+        <!-- Column 1 -->
+        <div class="space-y-5 pr-6">
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Kerala</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Drive Car in <span class="font-bold">Kochi</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Thrissur</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Kottayam</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Alappuzha</span></p>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="space-y-5 px-6">
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Trivandrum</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Quilon</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Varkala</span></p>
+          </div>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="space-y-5 pl-6">
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Calicut</span></p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="bg-yellow-500 p-2 rounded-md">
+              🚗
+            </span>
+            <p>Self Drive Car in <span class="font-bold">Kannur</span></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- footer -->
+    <footer class="bg-gray-100 rounded-t-3xl px-6 py-6">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Top Row -->
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+
+      <!-- Logo & Menu Links -->
+      <div class="flex flex-col items-center md:items-start">
+        <div class="text-2xl font-bold mb-2">
+          <span class="italic font-black">EVM</span><span class="text-yellow-500">wheels</span>
+        </div>
+        <div class="flex flex-wrap justify-center md:justify-start gap-4 text-sm">
+          <a href="#" class="hover:text-yellow-500">Home</a>
+          <a href="#" class="hover:text-yellow-500">About Us</a>
+          <a href="#" class="hover:text-yellow-500">Affiliate</a>
+          <a href="#" class="hover:text-yellow-500">Contact Us</a>
+          <a href="#" class="hover:text-yellow-500">My Account</a>
+          <a href="#" class="hover:text-yellow-500">Log out</a>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="text-center md:text-left">
+        <p><span class="font-semibold">Contact:</span> +91 7900000</p>
+        <p><span class="font-semibold">Email:</span> support@evmwheels.com</p>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-3">
+        <a href="#" class="bg-black text-white p-3 rounded-full hover:bg-yellow-500">
+          <!-- Facebook Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5A3.5 3.5 0 0 1 14 6h3v3h-3a1 1 0 0 0-1 1V12h4l-1 3h-3v7A10 10 0 0 0 22 12z"/>
+          </svg>
+        </a>
+        <a href="#" class="bg-black text-white p-3 rounded-full hover:bg-yellow-500">
+          <!-- Instagram Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h10zm-5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm4.5-.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5z"/>
+          </svg>
+        </a>
+        <a href="#" class="bg-black text-white p-3 rounded-full hover:bg-yellow-500">
+          <!-- LinkedIn Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5 2.5 2.5 0 0 1 4.98 3.5zM0 24h5V7H0v17zm7.5-11h4.8v1.7h.07c.67-1.2 2.3-2.5 4.73-2.5 5.05 0 6 3.3 6 7.6V24h-5v-6.9c0-1.64-.03-3.76-2.3-3.76-2.3 0-2.65 1.78-2.65 3.63V24h-5V13z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="flex flex-col md:flex-row justify-between items-center mt-6 text-sm text-center">
+      <p>Copyright © 2025 EVMWheels. All rights reserved.</p>
+      <div class="flex gap-2 flex-wrap justify-center">
+        <a href="#" class="hover:text-yellow-500">Privacy Policy</a> |
+        <a href="#" class="hover:text-yellow-500">Terms & Conditions</a> |
+        <a href="#" class="hover:text-yellow-500">Refund Policy</a> |
+        <a href="#" class="hover:text-yellow-500">Cancellation Policy</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Chat Icon -->
+  <div class="fixed bottom-4 right-4 bg-black text-white p-4 rounded-full shadow-lg">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8-1.676 0-3.245-.39-4.586-1.07L3 20l1.07-4.414C3.39 14.245 3 12.676 3 11c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+    </svg>
+  </div>
+</footer>
+  
+
+</body>
+</html>
